@@ -65,8 +65,9 @@ python heartbeat_presence.py
 
 - python 3.8+
 - discord desktop app (must be open!)
-- a pulsoid account with a heart rate monitor connected
+- a pulsoid account with a heart rate monitor connected / Supportet Devises: https://blog.pulsoid.net/monitors?from=mheader
 
 ---
 
 *made with 💓*
+
