@@ -1,0 +1,5 @@
+{
+  "pulsoid_token": "YOUR_PULSOID_TOKEN_HERE",
+  "discord_client_id": "YOUR_DISCORD_APP_ID_HERE",
+  "update_interval": 15
+}
